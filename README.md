@@ -1,6 +1,6 @@
 # isometric-pptx-slides
 
-Skill cho Claude Code, dùng để tạo file PowerPoint (`.pptx`) giải thích một hệ thống bằng **hình isometric có gói tin chạy dọc mũi tên**. Phù hợp với đồ án, seminar và báo cáo về an toàn thông tin, mạng, hệ thống hoặc thuật toán, nhất là khi người nghe chưa biết đề tài.
+Skill cho Claude Code, dùng để tạo file PowerPoint (`.pptx`) giải thích một hệ thống bằng **hình isometric có gói tin chạy dọc mũi tên**. Phù hợp với đồ án, seminar và báo cáo về an toàn thông tin, mạng, hệ thống hoặc thuật toán.
 
 ![Bốn slide trong bộ mẫu về DNS](docs/xem-truoc.png)
 
